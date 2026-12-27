@@ -20,6 +20,11 @@ dev = [
     "ruff>=0.8",
     "pip-licenses>=5.0",
 ]
+spike = [
+    "docling>=2.159.2",
+    "onnxruntime>=1.32.0",
+    "pdfplumber>=0.11.11",
+]
 
 [build-system]
 requires = ["hatchling"]

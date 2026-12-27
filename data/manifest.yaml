@@ -11,7 +11,8 @@ sources:
     page_count: 172
     note: >-
       Four CBUAE documents merged into one PDF (originally "CBUAE Rulebook Risk.pdf").
-      Pages 1-58 are a printout of the online rulebook and carry website navigation text.
+      Pages 1-58 are a browser printout of the online rulebook: bold words are vector shapes, not text
+      (see docs/adr/001-pdf-parser.md), and page 58 ends with website navigation.
     documents:
       - id: cbuae-credit-risk-c3-2024
         title: Credit Risk Management Regulation and Standards

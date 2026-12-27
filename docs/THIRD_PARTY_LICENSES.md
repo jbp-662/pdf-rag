@@ -30,11 +30,24 @@ are listed in full by `make licenses`.
 | ruff | lint + format | MIT |
 | pip-licenses | license check | MIT |
 
+## Spike-only (`spike` group, becomes runtime in Phase 1 per ADR-001)
+
+| Package | Used for | License |
+|---|---|---|
+| docling (+ docling-core, docling-parse, docling-ibm-models) | layout-aware parsing | MIT |
+| torch | runs Docling's models | BSD-3-Clause |
+| pdfplumber | shape detection for targeted OCR | MIT |
+| rapidocr | OCR | Apache-2.0 |
+| onnxruntime | runs the OCR models (safe file format) | MIT |
+
 ## Services and models
 
 | Name | Used for | License | Added in |
 |---|---|---|---|
 | Qdrant (Docker image `qdrant/qdrant`) | vector database | Apache-2.0 | 0.2 |
+| `docling-project/docling-layout-heron` | layout detection | Apache-2.0 | 0.4 (spike) |
+| `docling-project/docling-models` (TableFormer) | table structure | CDLA-Permissive-2.0 / Apache-2.0 | 0.4 (spike) |
+| PP-OCRv6 det/rec, PP-OCR cls (bundled in rapidocr) | OCR | Apache-2.0 | 0.4 (spike) |
 
 ## Considered and rejected
 

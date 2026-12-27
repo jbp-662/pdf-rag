@@ -37,9 +37,9 @@ four lines all said just "wrote document".
 
 ## Found in the data (for Phase 1)
 
-- Pages 1–58 are a printout of the CBUAE online rulebook. They carry website navigation text (page 1 ends with
-  "Risk Management / Credit Risk Management Regulation / Introduction / ..."; page 58 ends with the title of the
-  *next* regulation in the site menu). Cleaning must remove it.
+- Pages 1–58 are a printout of the CBUAE online rulebook. Page 58 ends with website navigation (a link to the
+  *next* regulation), which cleaning must remove. (Correction from step 3: the "Introduction / Scope / ..." text
+  that pypdf shows at the end of page 1 is not navigation; those are real headings stored out of reading order.)
 - The credit-risk document gives an effective date (30/11/2024) but no issue date, so `issued` is left empty.
 - Source URLs are still TODO in the manifest: to be filled with the official links.
 

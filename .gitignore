@@ -226,3 +226,6 @@ __marimo__/
 data/raw/
 data/interim/
 qdrant_storage/
+
+# Spike outputs (regenerable)
+spikes/*/output/
