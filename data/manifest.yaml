@@ -1,0 +1,58 @@
+# Source manifest: which PDFs we have, which documents are inside them, and their metadata.
+# The PDFs themselves are not in git (see data/README.md). This file is the record of what they are.
+#
+# A "source" is one PDF file on disk. It can hold several documents (like the CBUAE bundle below)
+# or exactly one. Page numbers are PDF page numbers, 1-based, inclusive.
+# Dates: YYYY-MM-DD, or YYYY-MM when the document only gives a month.
+
+sources:
+  - file: bundles/cbuae-rulebook-risk.pdf # relative to data/raw/
+    sha256: b4eff58b340722cb0264a225227c892e4d713a60a60188d385227282c3c61520
+    page_count: 172
+    note: >-
+      Four CBUAE documents merged into one PDF (originally "CBUAE Rulebook Risk.pdf").
+      Pages 1-58 are a printout of the online rulebook and carry website navigation text.
+    documents:
+      - id: cbuae-credit-risk-c3-2024
+        title: Credit Risk Management Regulation and Standards
+        issuer: CBUAE
+        doc_type: regulation
+        reference: C 3/2024
+        issued: null
+        effective: "2024-11-30"
+        pages: [1, 58]
+        source_url: null # TODO: link to the rulebook page
+
+      - id: cbuae-aml-digital-id-2022
+        title: >-
+          AML/CFT Guidance for Licensed Financial Institutions on Digital Identification
+          for Customer Due Diligence
+        issuer: CBUAE
+        doc_type: guidance
+        reference: null
+        issued: "2022-10-31"
+        effective: null
+        pages: [59, 84]
+        source_url: null # TODO
+
+      - id: cbuae-aml-str-2022
+        title: AML/CFT Guidance for Licensed Financial Institutions on Suspicious Transaction Reporting
+        issuer: CBUAE
+        doc_type: guidance
+        reference: null
+        issued: "2022-08-03"
+        effective: null
+        pages: [85, 130]
+        source_url: null # TODO
+
+      - id: cbuae-aml-cdd-kyc-2025
+        title: >-
+          AML/CFT Guidance for Licensed Financial Institutions on Customer Due Diligence/Know Your
+          Customer and Record-Keeping
+        issuer: CBUAE
+        doc_type: guidance
+        reference: null
+        issued: "2025-10"
+        effective: null
+        pages: [131, 172]
+        source_url: null # TODO

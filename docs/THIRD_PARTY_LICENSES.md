@@ -16,6 +16,8 @@ This repository is MIT-licensed. Every dependency and model must be compatible w
 |---|---|---|---|
 | pydantic-settings | typed configuration | MIT | 0.1 |
 | pydantic (via pydantic-settings) | data validation | MIT | 0.1 |
+| pypdf | splitting PDFs into documents | BSD-3-Clause | 0.3 |
+| PyYAML | reading `data/manifest.yaml` | MIT | 0.3 |
 
 Smaller transitive dependencies (python-dotenv BSD-3-Clause, typing_extensions PSF-2.0, annotated-types MIT, ...)
 are listed in full by `make licenses`.

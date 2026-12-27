@@ -1,4 +1,4 @@
-.PHONY: install lint format test licenses check qdrant-up qdrant-down
+.PHONY: install lint format test licenses check split qdrant-up qdrant-down
 
 install:        ## create .venv and install all dependencies from uv.lock
 	uv sync
@@ -18,6 +18,9 @@ licenses:       ## fail if any runtime dependency has a license that conflicts w
 	./scripts/check_licenses.sh
 
 check: lint test licenses   ## everything CI runs
+
+split:          ## split source PDFs into one PDF per document (see data/README.md)
+	uv run pdf-rag-split
 
 qdrant-up:
 	docker compose up -d qdrant
