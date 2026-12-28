@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: raw source PDFs are never committed
+data/raw/
+data/interim/
+qdrant_storage/
+
+# Spike outputs (regenerable)
+spikes/*/output/
